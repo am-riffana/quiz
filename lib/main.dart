@@ -109,7 +109,7 @@ class _QuizPageState extends State<QuizPage> {
             },
             child:  Text(
               'True',
-              style: TextStyle(color: Colors.white, fontSize: 20),
+              style: TextStyle(color: const Color.fromARGB(255, 255, 231, 231), fontSize: 20),
             ),
           ),
         ),
