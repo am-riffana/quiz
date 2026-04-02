@@ -58,7 +58,7 @@ class _QuizPageState extends State<QuizPage> {
     setState(() {
       if (userAnswer == correctAnswer) {
         scoreKeeper.add(
-          const Icon(Icons.done, color: Colors.green),
+          const Icon(Icons.done, color: Color.fromARGB(255, 105, 183, 108)),
         );
       } else {
         scoreKeeper.add(
@@ -80,7 +80,6 @@ class _QuizPageState extends State<QuizPage> {
       }
     });
   }
-
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -99,7 +98,6 @@ class _QuizPageState extends State<QuizPage> {
             ),
           ),
         ),
-
         Padding(
           padding:  EdgeInsets.all(20),
           child: TextButton(
@@ -115,9 +113,7 @@ class _QuizPageState extends State<QuizPage> {
             ),
           ),
         ),
-
          SizedBox(height: 10),
-
         Padding(
           padding:  EdgeInsets.all(20),
           child: TextButton(
@@ -133,7 +129,6 @@ class _QuizPageState extends State<QuizPage> {
             ),
           ),
         ),
-
         // SCORE ROW
         Row(
           children: scoreKeeper,
